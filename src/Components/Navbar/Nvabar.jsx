@@ -1,4 +1,5 @@
 import React from 'react'
+import scannerImg from '../../assets/scanner.jpg';
 
 function Navbar() {
     return (
@@ -6,17 +7,17 @@ function Navbar() {
             {/* main content  */}
             <div className="">
                 {/* react image  */}
-                <div className="flex justify-center mb-2">
-                    <img className='w-28' src="https://www.devknus.com/img/react.png"
+                    <img className='w-28' src={scannerImg}
                         alt="img" />
+                       
                 </div>
 
                 {/* heading  */}
                 <div className="heading">
-                    <span className='text-2xl text-white font-bold'>React QR Code Generator</span>
+                    <span className='text-2xl text-white font-bold mt-4 pt-2'>React QR Code Generator</span>
                 </div>
             </div>
-        </div>
+        
     )
 }
 
